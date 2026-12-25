@@ -4,6 +4,7 @@
 
 [![Release](https://img.shields.io/github/v/release/0x000NULL/vicehook?color=ff3e9a)](https://github.com/0x000NULL/vicehook/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/0x000NULL/vicehook/total?color=2ee6d6)](https://github.com/0x000NULL/vicehook/releases)
+[![Fork release downloads](https://img.shields.io/badge/fork%20release%20downloads-0-lightgrey)](https://github.com/Yannam-Builds/vicehook/releases)
 [![Build](https://github.com/0x000NULL/vicehook/actions/workflows/build.yml/badge.svg)](https://github.com/0x000NULL/vicehook/actions/workflows/build.yml)
 
 <p>
